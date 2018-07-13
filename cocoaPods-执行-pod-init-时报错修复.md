@@ -1,6 +1,7 @@
 Xcode 版本升级 9.4之后,执行 pod init 会报错.错误原因应该是 cocoaPods 版本和 Xcode 不对应.所以升级 cocoaPods 就好了.
 
 ```c
+// 终端输入命令
 sudo gem install cocoapods --pre
 ```
 
